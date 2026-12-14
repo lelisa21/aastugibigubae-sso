@@ -1,0 +1,2537 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-13T05:42:12.740Z",
+  "groups": [
+    {
+      "group_id": "c8dmagh5h48rbikivg6neahz",
+      "group_name": "የመዝሙርና ሥነ ጥበባትክፍል",
+      "sub_groups": [
+        {
+          "sub_group_id": "cgsfj59sq38h3gi3z23no2oq",
+          "sub_group_name": "የመዝሙር ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "cl38b2chatvm137n875s8rbm",
+          "sub_group_name": "ሥነ ጥበባት ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "celtrgsjuwtxj5wuj0xcuvca",
+          "sub_group_name": "ሥነ ሥዕል ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "c3xid09dvvlaaios5pzu9nvv",
+          "sub_group_name": "የበገና ንዑስ ክፍል"
+        }
+      ]
+    },
+    {
+      "group_id": "crinqat2cxq41xu8zj9lk3mk",
+      "group_name": "የልማት እና ገቢ አሰባሰብ ክፍል",
+      "sub_groups": [
+        {
+          "sub_group_id": "cvg5din0ntlp8njnq396yb4w",
+          "sub_group_name": "የፕሮጀክት ቀረጻና ትግበራ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "cv562lpqrck755oj11yxsfz8",
+          "sub_group_name": "የገቢ ማሰባሰቢያ ንዑስ ክፍል"
+        }
+      ]
+    },
+    {
+      "group_id": "czzuo6iykxkbpt36paxw0jb9",
+      "group_name": "የትምህርትና ሐዋርያዊ አገልግሎት ክፍል አባላት መረጃ መመዝገቢያ",
+      "sub_groups": [
+        {
+          "sub_group_id": "c0dvcgnh2aet9h4fggjyomq0",
+          "sub_group_name": "የሐዋርያዊ አገልግሎት ማስተባበሪያ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "cj5ayxll05mlt398rjlametb",
+          "sub_group_name": "ሥርዓተ ትምህርት ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "cca5uefo2ml3xwvz8gisy0u0",
+          "sub_group_name": "ቤተ አብርሃም ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "ch0w5inzt1qg255hy2c5b5vq",
+          "sub_group_name": "የመምህራን ምደባ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "c9exx6hn3braglls8ym3kus3",
+          "sub_group_name": "የአብነት ትምህርት ማስተባበሪያ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "c45nj2yn8pcd7m4omi4oy766",
+          "sub_group_name": "ትምህርታዊ ሥነ-ጽሑፍ ንዑስ ክፍል"
+        }
+      ]
+    },
+    {
+      "group_id": "cgov8ymxge6v8zvvjfz9l87t",
+      "group_name": "የባችና መርሐግብራት ማስተባበሪያ ክፍል",
+      "sub_groups": [
+        {
+          "sub_group_id": "ctz4coti2buv4kgh6alc36ik",
+          "sub_group_name": "የመርሃ ግብራት ጥራት ቁጥጥርና ቦታ ዝግጅት ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "cvblm2kty8ds760i1xs2zxdq",
+          "sub_group_name": "የጉዞ፣ የበዓላትና ፅዋ መርሃ ግብራት ማስተባበሪያ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "cnkii2rc0ax2dxxwp3xm49dv",
+          "sub_group_name": "የማስታወቂያና ቅስቀሳ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "c6juzxun12rr1lug32n8dkaa",
+          "sub_group_name": "ባችና ዲፓርትመንት"
+        }
+      ]
+    },
+    {
+      "group_id": "cutdlh8zw893jehktzrvguc1",
+      "group_name": "የአባላት እንክብካቤ፣ ምክክርና አቅም ማጎልበቻ ክፍል",
+      "sub_groups": [
+        {
+          "sub_group_id": "c7i9vdfmrewha7u0qr1im7n1",
+          "sub_group_name": "የምክክር አገልግሎት ማስተባበሪያ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "coroy1qihotg1svsddrxq47x",
+          "sub_group_name": "የንስሐ አገልግሎት ማስተባበሪያ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "c0j0bbhoo1y80caxjuljhd20",
+          "sub_group_name": "ቤተሰብ መዋቅር ማስተባበሪያ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "cqxt9uifzsn4lmg3tcz9pryi",
+          "sub_group_name": "የአቅም ማጎልበቻ ሥልጠና ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "cuklv4tuqnadoru0r315msnh",
+          "sub_group_name": "ቤተ ጳውሎስ ንዑስ ክፍል"
+        }
+      ]
+    },
+    {
+      "group_id": "caffxmc6arlrsjrjs17foyvr",
+      "group_name": "ሒሳብና ንብረት ክፍል አባላት መረጃ መመዝገቢያ",
+      "sub_groups": [
+        {
+          "sub_group_id": "ccvhlpuyxqb6ptgax60dtv5c",
+          "sub_group_name": "የሒሳብ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "cshx1emunbas9g8qte02x3ck",
+          "sub_group_name": "የንብረት ንዑስ ክፍል"
+        }
+      ]
+    },
+    {
+      "group_id": "chx57r0w6cvm24xj6xigmrdq",
+      "group_name": "የሞያና በጎ አድራጎት ማስተባበሪያ ክፍል",
+      "sub_groups": [
+        {
+          "sub_group_id": "cf44vx2v29z46hzouzn5vun8",
+          "sub_group_name": "የሞያ አገልግሎት ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "c8yk1nms9xtn9rnw3vs4ttmf",
+          "sub_group_name": "የበጎ አድራጎት ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "clv3sohv6z9ofael7ibj6we6",
+          "sub_group_name": "የቤተ መጻሕፍትና መዛግብት ንዑስ ክፍል"
+        }
+      ]
+    },
+    {
+      "group_id": "cp6gv55ytghvrzemvtegk0lh",
+      "group_name": "የቋንቋዎችና ልዩ ፍላጎቶች አገልግሎት ማስተባበሪያ ክፍል",
+      "sub_groups": [
+        {
+          "sub_group_id": "c0s1nj62tm7hx89kwx7j8vtm",
+          "sub_group_name": "የቋንቋዎች ማስተባበሪያ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "ctkmm463j2uutht8lsup6tzx",
+          "sub_group_name": "የልዩ ፍላጎት መርሓግብራት ማስተባበሪያ ንዑስ ክፍል"
+        }
+      ]
+    },
+    {
+      "group_id": "cfiiqwwyraukhsnbwtjl7xew",
+      "group_name": "ዕቅድ ክትትል፣ ሪፖርትና መረጃ ማደራጃ ክፍል",
+      "sub_groups": [
+        {
+          "sub_group_id": "cykfj77by3zr72nzs8l1omk6",
+          "sub_group_name": "ዕቅድ ክትትልና ሪፖርት ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "cgk7kiishw4a3h6qzmbga9x1",
+          "sub_group_name": "መረጃ ማደራጃ ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "c21eaazili6yc2ll622s6qpz",
+          "sub_group_name": "ኢንፎርሜሽን ቴክኖሎጂ / አይቲ ንዑስ ክፍል"
+        }
+      ]
+    },
+    {
+      "group_id": "cpvikt0rq2yg0eg933f6b71f",
+      "group_name": "የኦዲት እና ኢንስፔክሽን አገልግሎት ክፍል",
+      "sub_groups": [
+        {
+          "sub_group_id": "csd9q9cp7qvvkeg8rnvbc8gn",
+          "sub_group_name": "የኦዲት ንዑስ ክፍል"
+        },
+        {
+          "sub_group_id": "c338ly3fh4saiccwu54j5d9b",
+          "sub_group_name": "የኢንስፔክሽን ንዑስ ክፍል"
+        }
+      ]
+    },
+    {
+      "group_id": "cia7c89h8zw9hudcuwn46bri",
+      "group_name": "የጊቢጉባኤ ጽሕፈት ቤት",
+      "sub_groups": []
+    }
+  ],
+  "users": [
+    {
+      "id": "cuzgj2o1uan72lo0xue5loa9",
+      "first_name": "ሚካኤል",
+      "father_name": "ገብረ",
+      "grandfather_name": "ወልደ",
+      "phone_number": "0911000001",
+      "second_phone_number": null,
+      "student_id": "ETS1001/17",
+      "year": 2,
+      "department": "Software Engineering",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section B",
+      "dorm": 2,
+      "block": 2,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "c8dmagh5h48rbikivg6neahz",
+          "group_name": "የመዝሙርና ሥነ ጥበባትክፍል",
+          "position": "leader",
+          "sub_groups": [
+            {
+              "sub_group_id": "cgsfj59sq38h3gi3z23no2oq",
+              "sub_group_name": "የመዝሙር ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$2de85dd333046dd98e66c4c0cf05f506$dedead33b3d5ed7ae45ed01d58c5aab0eaaa58e566fd353f1079204ffd265f744f4ed14b7cfc88655ec95c0fd542cfaa6592a72e7d7ae33756b74a6b1015abd5",
+      "initial_password": "290423"
+    },
+    {
+      "id": "cylu367a43cekota86kyba4y",
+      "first_name": "ማርያም",
+      "father_name": "ተስፋዬ",
+      "grandfather_name": "ኃይለማርያም",
+      "phone_number": "0911000002",
+      "second_phone_number": null,
+      "student_id": "ETS1002/18",
+      "year": 3,
+      "department": "Electrical and Computer Engineering",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section C",
+      "dorm": 3,
+      "block": 3,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "c8dmagh5h48rbikivg6neahz",
+          "group_name": "የመዝሙርና ሥነ ጥበባትክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "cl38b2chatvm137n875s8rbm",
+              "sub_group_name": "ሥነ ጥበባት ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$10072dab999f3fc6c9c8cdd6302c433b$d324c9cbb1bbe1efaf51d21defb8008bb4cd6fd7f7cd8e4e61d07770c4de64d20afd30580526100c83f19f2510132d40712b111eafa35d31ab989b880a0afdd6",
+      "initial_password": "147165"
+    },
+    {
+      "id": "cxc5q726h5uyig9p72r813rx",
+      "first_name": "ዮሐንስ",
+      "father_name": "ኃይሉ",
+      "grandfather_name": "ግርማ",
+      "phone_number": "0911000003",
+      "second_phone_number": "0912000003",
+      "student_id": "ETS1003/16",
+      "year": 4,
+      "department": "Civil Engineering",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section D",
+      "dorm": 4,
+      "block": 4,
+      "christian_name": null,
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "c8dmagh5h48rbikivg6neahz",
+          "group_name": "የመዝሙርና ሥነ ጥበባትክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "celtrgsjuwtxj5wuj0xcuvca",
+              "sub_group_name": "ሥነ ሥዕል ንዑስ ክፍል",
+              "position": "leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$0ae4c6f917bc9eafd5ada68fb75461f4$d727245e799c9663ea9fa9bf7102422e25b337668eba809d2ff76b0cd15d238ecca4884cf406c59136c4527d7600fd319ac213c3577ee51f1616b3598bf9674c",
+      "initial_password": "946859"
+    },
+    {
+      "id": "cnl2csqqkiyhojxm5u5g2axg",
+      "first_name": "ሕይወት",
+      "father_name": "ደረጀ",
+      "grandfather_name": "ተክለ",
+      "phone_number": "0911000004",
+      "second_phone_number": null,
+      "student_id": "ETS1004/17",
+      "year": 5,
+      "department": "Mechanical Engineering",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section A",
+      "dorm": 5,
+      "block": 5,
+      "christian_name": "ሚካኤል",
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": true,
+        "granted_by": "c4e4j5ee7j4zpi48urq3d7s9",
+        "granted_at": "2026-12-13T05:42:12.740Z",
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "c8dmagh5h48rbikivg6neahz",
+          "group_name": "የመዝሙርና ሥነ ጥበባትክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "c3xid09dvvlaaios5pzu9nvv",
+              "sub_group_name": "የበገና ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$831c494102dd12c8da67dc8e50c62ab0$2577945ed44a21cc5f82b523d7276face872017405a040899cdbff332b0a3ff9c830fcf8c9ad1147c9d598ecc927a4515828cf832625f4f8d0de8535456e910a",
+      "initial_password": "538949"
+    },
+    {
+      "id": "cgwtx08vqfzpqgzkd1zcpz3s",
+      "first_name": "ዳዊት",
+      "father_name": "አለሙ",
+      "grandfather_name": "አስፋው",
+      "phone_number": "0911000005",
+      "second_phone_number": null,
+      "student_id": "ETS1005/18",
+      "year": 6,
+      "department": "Architecture",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section B",
+      "dorm": 6,
+      "block": 6,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "crinqat2cxq41xu8zj9lk3mk",
+          "group_name": "የልማት እና ገቢ አሰባሰብ ክፍል",
+          "position": "leader",
+          "sub_groups": [
+            {
+              "sub_group_id": "cvg5din0ntlp8njnq396yb4w",
+              "sub_group_name": "የፕሮጀክት ቀረጻና ትግበራ ንዑስ ክፍል",
+              "position": "vice_leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$8be1a7a6aa34fc19c2fd0696436167de$90a75d93bd53aec5621457d54c3cda9cb457816681ca50444987519edc6c0d5e22686b88a7306a9f9231c39fdbe263dc95dd36ff001f94090ac960454da044b2",
+      "initial_password": "433504"
+    },
+    {
+      "id": "cptvzdmdafyb7pamlf8e9hy9",
+      "first_name": "ሳራ",
+      "father_name": "ታደሰ",
+      "grandfather_name": "መኮንን",
+      "phone_number": "0911000006",
+      "second_phone_number": "0912000006",
+      "student_id": "ETS1006/16",
+      "year": 7,
+      "department": "Biotechnology",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section C",
+      "dorm": 7,
+      "block": 1,
+      "christian_name": null,
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "crinqat2cxq41xu8zj9lk3mk",
+          "group_name": "የልማት እና ገቢ አሰባሰብ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "cv562lpqrck755oj11yxsfz8",
+              "sub_group_name": "የገቢ ማሰባሰቢያ ንዑስ ክፍል",
+              "position": "leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$34f033d2152a11022331ae631e00e71a$0f1620e23b0bc01c853950f1342c651c65c891bee7ffb8b250d797ca657b82179060c22c1a17157b9f9cb54146c9a85c7b697c4135a78e14bdb2b98f7e7605ad",
+      "initial_password": "400658"
+    },
+    {
+      "id": "cdtcvkfx0c9reeb47bd76ii7",
+      "first_name": "አቤል",
+      "father_name": "በቀለ",
+      "grandfather_name": "ወልደ",
+      "phone_number": "0911000007",
+      "second_phone_number": null,
+      "student_id": "ETS1007/17",
+      "year": 1,
+      "department": "Applied Science",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section D",
+      "dorm": 8,
+      "block": 2,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "czzuo6iykxkbpt36paxw0jb9",
+          "group_name": "የትምህርትና ሐዋርያዊ አገልግሎት ክፍል አባላት መረጃ መመዝገቢያ",
+          "position": "leader",
+          "sub_groups": [
+            {
+              "sub_group_id": "c0dvcgnh2aet9h4fggjyomq0",
+              "sub_group_name": "የሐዋርያዊ አገልግሎት ማስተባበሪያ ንዑስ ክፍል",
+              "position": "secretary"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$ef5bab44bb794a5b00bcfb474b471469$ca30c8b6c15868ea5bf099bd401372b4e20ad55bb17bb11a5e0887864f6570fe0e35c82d8aec6a0fd9c46a572d735a032365ebbd3a426b5e488739caedfff4e5",
+      "initial_password": "379666"
+    },
+    {
+      "id": "c3cas4bcvkej3b206xofsz4s",
+      "first_name": "ሩት",
+      "father_name": "ሙሉጌታ",
+      "grandfather_name": "ኃይለማርያም",
+      "phone_number": "0911000008",
+      "second_phone_number": null,
+      "student_id": "ETS1008/18",
+      "year": 2,
+      "department": "Food Science",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section A",
+      "dorm": 9,
+      "block": 3,
+      "christian_name": "ሚካኤል",
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": true,
+        "granted_by": "c4e4j5ee7j4zpi48urq3d7s9",
+        "granted_at": "2026-12-13T05:42:12.740Z",
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "czzuo6iykxkbpt36paxw0jb9",
+          "group_name": "የትምህርትና ሐዋርያዊ አገልግሎት ክፍል አባላት መረጃ መመዝገቢያ",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "cj5ayxll05mlt398rjlametb",
+              "sub_group_name": "ሥርዓተ ትምህርት ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$49ff5b3d7010256421179e824cd727ad$e67a8ab415cdf905d7d1b04436dfc71fd4c824771b34540ad49317ff39af271dba028f1d7b1b719c8137c5aa0486a25aff66c931ba5f86b05605f4a4f46c056d",
+      "initial_password": "385286"
+    },
+    {
+      "id": "cza1h7qdsinh8icxht68jtjz",
+      "first_name": "ተስፋዬ",
+      "father_name": "ገብረ",
+      "grandfather_name": "ግርማ",
+      "phone_number": "0911000009",
+      "second_phone_number": "0912000009",
+      "student_id": "ETS1009/16",
+      "year": 3,
+      "department": "Software Engineering",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section B",
+      "dorm": 10,
+      "block": 4,
+      "christian_name": null,
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "czzuo6iykxkbpt36paxw0jb9",
+          "group_name": "የትምህርትና ሐዋርያዊ አገልግሎት ክፍል አባላት መረጃ መመዝገቢያ",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "cca5uefo2ml3xwvz8gisy0u0",
+              "sub_group_name": "ቤተ አብርሃም ንዑስ ክፍል",
+              "position": "leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$d5cbe3add23e7d9b9db818b48dcfd3cb$cb69a33999111846ddeaca10ce74a7afd1d55d4373ca34ed88a6d0523a97814676a9adb14986ec2c7b4de4ee0dd76e8aceb55cdb41c850737a66811183d51f98",
+      "initial_password": "862345"
+    },
+    {
+      "id": "cletly4l9odppsep8rca1ck3",
+      "first_name": "ሰላማዊት",
+      "father_name": "ተስፋዬ",
+      "grandfather_name": "ተክለ",
+      "phone_number": "0911000010",
+      "second_phone_number": null,
+      "student_id": "ETS1010/17",
+      "year": 4,
+      "department": "Electrical and Computer Engineering",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section C",
+      "dorm": 11,
+      "block": 5,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "czzuo6iykxkbpt36paxw0jb9",
+          "group_name": "የትምህርትና ሐዋርያዊ አገልግሎት ክፍል አባላት መረጃ መመዝገቢያ",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "ch0w5inzt1qg255hy2c5b5vq",
+              "sub_group_name": "የመምህራን ምደባ ንዑስ ክፍል",
+              "position": "vice_leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$194226b3bf5df110c02161c130f66c84$a330afba640363b2390641b39cfa41f9e7144a636e6e4284915f0bbdb6804fc2c3bdb6ab75c42707ffa272b90d4a8e7ea0a20201402c5335bb7a31848c65b342",
+      "initial_password": "485090"
+    },
+    {
+      "id": "c3fc24ijgsazwnha7y3b9wqj",
+      "first_name": "ናትናኤል",
+      "father_name": "ኃይሉ",
+      "grandfather_name": "አስፋው",
+      "phone_number": "0911000011",
+      "second_phone_number": null,
+      "student_id": "ETS1011/18",
+      "year": 5,
+      "department": "Civil Engineering",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section D",
+      "dorm": 12,
+      "block": 6,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "czzuo6iykxkbpt36paxw0jb9",
+          "group_name": "የትምህርትና ሐዋርያዊ አገልግሎት ክፍል አባላት መረጃ መመዝገቢያ",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "c9exx6hn3braglls8ym3kus3",
+              "sub_group_name": "የአብነት ትምህርት ማስተባበሪያ ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$133cb0f35cc21975ed2bc6b0636480c9$cdd35fc90e7f9d975c917b0a87331064783233646de419e26eb31a29455c3632f5c372d3ea25754bef6c621f77e6c8119983703d97205a33b5a911fb6d611244",
+      "initial_password": "558619"
+    },
+    {
+      "id": "cjhvbwnzqrq6ju683q5qg2ow",
+      "first_name": "ሄለን",
+      "father_name": "ደረጀ",
+      "grandfather_name": "መኮንን",
+      "phone_number": "0911000012",
+      "second_phone_number": "0912000012",
+      "student_id": "ETS1012/16",
+      "year": 6,
+      "department": "Mechanical Engineering",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section A",
+      "dorm": 1,
+      "block": 1,
+      "christian_name": "ሚካኤል",
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": true,
+        "granted_by": "c4e4j5ee7j4zpi48urq3d7s9",
+        "granted_at": "2026-12-13T05:42:12.740Z",
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "czzuo6iykxkbpt36paxw0jb9",
+          "group_name": "የትምህርትና ሐዋርያዊ አገልግሎት ክፍል አባላት መረጃ መመዝገቢያ",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "c45nj2yn8pcd7m4omi4oy766",
+              "sub_group_name": "ትምህርታዊ ሥነ-ጽሑፍ ንዑስ ክፍል",
+              "position": "leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$e6c40fcdae2fa9b439e13f1ef41812ae$635dc615ac07804df8490c7452f975e12149df4471791ad722f89c7c387dbb29dcd167ae0179b3742760aea5f9a185f1cc911a910158cd3433c5cab2803060d8",
+      "initial_password": "334635"
+    },
+    {
+      "id": "c81abh9v9s1qg840nr4xtqtt",
+      "first_name": "ሚካኤል",
+      "father_name": "አለሙ",
+      "grandfather_name": "ወልደ",
+      "phone_number": "0911000013",
+      "second_phone_number": null,
+      "student_id": "ETS1013/17",
+      "year": 7,
+      "department": "Architecture",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section B",
+      "dorm": 2,
+      "block": 2,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cgov8ymxge6v8zvvjfz9l87t",
+          "group_name": "የባችና መርሐግብራት ማስተባበሪያ ክፍል",
+          "position": "leader",
+          "sub_groups": [
+            {
+              "sub_group_id": "ctz4coti2buv4kgh6alc36ik",
+              "sub_group_name": "የመርሃ ግብራት ጥራት ቁጥጥርና ቦታ ዝግጅት ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$43105ce8760ab0c9c0c7e4325fc0765e$c179a0469ec381b4d3a3c53caa81f491072f08ea693c6c125b8494293ecbe806d36ae0469b2cba9dd37388c1b0bf4f422c8c4a3525b89459ba094e48115989c5",
+      "initial_password": "596210"
+    },
+    {
+      "id": "c2gjmefibu1ub800baqar816",
+      "first_name": "ማርያም",
+      "father_name": "ታደሰ",
+      "grandfather_name": "ኃይለማርያም",
+      "phone_number": "0911000014",
+      "second_phone_number": null,
+      "student_id": "ETS1014/18",
+      "year": 1,
+      "department": "Biotechnology",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section C",
+      "dorm": 3,
+      "block": 3,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cgov8ymxge6v8zvvjfz9l87t",
+          "group_name": "የባችና መርሐግብራት ማስተባበሪያ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "cvblm2kty8ds760i1xs2zxdq",
+              "sub_group_name": "የጉዞ፣ የበዓላትና ፅዋ መርሃ ግብራት ማስተባበሪያ ንዑስ ክፍል",
+              "position": "secretary"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$a054af9935b78c47c5a0683477dc2fab$f7c52fb2cc4b121285209e71d98bf698387ac5a404fad39b3bfaacb4412b817f9531c74d4845a5d71a5a23c35a9fe93615edde7c8ddd6e21620d3cc8af033863",
+      "initial_password": "673441"
+    },
+    {
+      "id": "cc9w7hr75gf5snhit9ja0657",
+      "first_name": "ዮሐንስ",
+      "father_name": "በቀለ",
+      "grandfather_name": "ግርማ",
+      "phone_number": "0911000015",
+      "second_phone_number": "0912000015",
+      "student_id": "ETS1015/16",
+      "year": 2,
+      "department": "Applied Science",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section D",
+      "dorm": 4,
+      "block": 4,
+      "christian_name": null,
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cgov8ymxge6v8zvvjfz9l87t",
+          "group_name": "የባችና መርሐግብራት ማስተባበሪያ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "cnkii2rc0ax2dxxwp3xm49dv",
+              "sub_group_name": "የማስታወቂያና ቅስቀሳ ንዑስ ክፍል",
+              "position": "vice_leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$4a6c46c256d1fd6194263bfb0b22cdf4$35f0c2ed94514ce152e2746eb456afb44a07d7e4f82711a4260a4ab6f8d78a6b70bbd7cfbf88b0fc6de351dd33e2733fa089b54662923b458f10a76e19936e7d",
+      "initial_password": "674097"
+    },
+    {
+      "id": "c79z9rzu6ldlzo5zby0nm6d1",
+      "first_name": "ሕይወት",
+      "father_name": "ሙሉጌታ",
+      "grandfather_name": "ተክለ",
+      "phone_number": "0911000016",
+      "second_phone_number": null,
+      "student_id": "ETS1016/17",
+      "year": 3,
+      "department": "Food Science",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section A",
+      "dorm": 5,
+      "block": 5,
+      "christian_name": "ሚካኤል",
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": true,
+        "granted_by": "c4e4j5ee7j4zpi48urq3d7s9",
+        "granted_at": "2026-12-13T05:42:12.740Z",
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cgov8ymxge6v8zvvjfz9l87t",
+          "group_name": "የባችና መርሐግብራት ማስተባበሪያ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "c6juzxun12rr1lug32n8dkaa",
+              "sub_group_name": "ባችና ዲፓርትመንት",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$2e715e6c14c8b58ccd35702452adc842$7ef4716231ff50dcf87f79ceb416fa308fea1964570bbba382b591fad86f4b6cc1e5b655f66404251deb753c694d1b5287e1fe80e9de2dfe1603fe38c7bd0600",
+      "initial_password": "960750"
+    },
+    {
+      "id": "c53oehlc96l9fu6c7d0yztqq",
+      "first_name": "ዳዊት",
+      "father_name": "ገብረ",
+      "grandfather_name": "አስፋው",
+      "phone_number": "0911000017",
+      "second_phone_number": null,
+      "student_id": "ETS1017/18",
+      "year": 4,
+      "department": "Software Engineering",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section B",
+      "dorm": 6,
+      "block": 6,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cutdlh8zw893jehktzrvguc1",
+          "group_name": "የአባላት እንክብካቤ፣ ምክክርና አቅም ማጎልበቻ ክፍል",
+          "position": "leader",
+          "sub_groups": [
+            {
+              "sub_group_id": "c7i9vdfmrewha7u0qr1im7n1",
+              "sub_group_name": "የምክክር አገልግሎት ማስተባበሪያ ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$a112dc4f825928beb073f5cd90480dc9$a9cd8b06a3952eefaa09613f750150fee7377b38e9715f7aa6703bc461f2905818f11053ac8c9e7a7cebea84aaae2872a86dcc6bdf0adbc02ad1c07681cf204d",
+      "initial_password": "984745"
+    },
+    {
+      "id": "cgcm9ems7jba131f68ylwhs0",
+      "first_name": "ሳራ",
+      "father_name": "ተስፋዬ",
+      "grandfather_name": "መኮንን",
+      "phone_number": "0911000018",
+      "second_phone_number": "0912000018",
+      "student_id": "ETS1018/16",
+      "year": 5,
+      "department": "Electrical and Computer Engineering",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section C",
+      "dorm": 7,
+      "block": 1,
+      "christian_name": null,
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cutdlh8zw893jehktzrvguc1",
+          "group_name": "የአባላት እንክብካቤ፣ ምክክርና አቅም ማጎልበቻ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "coroy1qihotg1svsddrxq47x",
+              "sub_group_name": "የንስሐ አገልግሎት ማስተባበሪያ ንዑስ ክፍል",
+              "position": "leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$9356d5f3dd60886b4ad4219f30907c93$f850e65ec1c1759349b80f967ce110e87706a468fcd4fc8fd4b0a763f3a42d0955e62f67fa0f7d0e1de287508709f5f50cc25f158fa58e21ba9e47bf2a5c249c",
+      "initial_password": "878549"
+    },
+    {
+      "id": "cr9m58hwzhnr3mplgnmis5tv",
+      "first_name": "አቤል",
+      "father_name": "ኃይሉ",
+      "grandfather_name": "ወልደ",
+      "phone_number": "0911000019",
+      "second_phone_number": null,
+      "student_id": "ETS1019/17",
+      "year": 6,
+      "department": "Civil Engineering",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section D",
+      "dorm": 8,
+      "block": 2,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cutdlh8zw893jehktzrvguc1",
+          "group_name": "የአባላት እንክብካቤ፣ ምክክርና አቅም ማጎልበቻ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "c0j0bbhoo1y80caxjuljhd20",
+              "sub_group_name": "ቤተሰብ መዋቅር ማስተባበሪያ ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$ecfdd6b36ed5c6dfd9c5854a33d1da77$de5aa0cc27bdfa2cd09f4d94be222aeb9a3516e5e9370b974a1f1a3f1ae8fdac210bb16fbe6e0251268c33a2f1a687639bd18389141fda5edc12a9982a338dd6",
+      "initial_password": "343590"
+    },
+    {
+      "id": "c8ignaqc9uwtzhcqnnr09ufo",
+      "first_name": "ሩት",
+      "father_name": "ደረጀ",
+      "grandfather_name": "ኃይለማርያም",
+      "phone_number": "0911000020",
+      "second_phone_number": null,
+      "student_id": "ETS1020/18",
+      "year": 7,
+      "department": "Mechanical Engineering",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section A",
+      "dorm": 9,
+      "block": 3,
+      "christian_name": "ሚካኤል",
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": true,
+        "granted_by": "c4e4j5ee7j4zpi48urq3d7s9",
+        "granted_at": "2026-12-13T05:42:12.740Z",
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cutdlh8zw893jehktzrvguc1",
+          "group_name": "የአባላት እንክብካቤ፣ ምክክርና አቅም ማጎልበቻ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "cqxt9uifzsn4lmg3tcz9pryi",
+              "sub_group_name": "የአቅም ማጎልበቻ ሥልጠና ንዑስ ክፍል",
+              "position": "vice_leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$be669fb4a2f0838d5fb7b53376a1b2bc$dfe124fe8140c6df3e3147373c73ef013bfa2c4bc91c73acafce3c6da2e7b5eb19e531680a68f16efa280d10f7f6d68fe350ba836707a9d997bdb7d60b9bcab7",
+      "initial_password": "918075"
+    },
+    {
+      "id": "ci364mbdngrma78ydf31zmiw",
+      "first_name": "ተስፋዬ",
+      "father_name": "አለሙ",
+      "grandfather_name": "ግርማ",
+      "phone_number": "0911000021",
+      "second_phone_number": "0912000021",
+      "student_id": "ETS1021/16",
+      "year": 1,
+      "department": "Architecture",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section B",
+      "dorm": 10,
+      "block": 4,
+      "christian_name": null,
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cutdlh8zw893jehktzrvguc1",
+          "group_name": "የአባላት እንክብካቤ፣ ምክክርና አቅም ማጎልበቻ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "cuklv4tuqnadoru0r315msnh",
+              "sub_group_name": "ቤተ ጳውሎስ ንዑስ ክፍል",
+              "position": "secretary"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$d52b97cf0f74515af316860f15eab842$787bf913cde55ddb492a6302f5e7247b4cd88ca4b2636b203b50d7a672a0a4af2f94455aa0bcd1b303aca4551aea00970f2970836e76edcc25c7987aaac0e9b3",
+      "initial_password": "098180"
+    },
+    {
+      "id": "cttovgmzen0wcahd3xocf9n1",
+      "first_name": "ሰላማዊት",
+      "father_name": "ታደሰ",
+      "grandfather_name": "ተክለ",
+      "phone_number": "0911000022",
+      "second_phone_number": null,
+      "student_id": "ETS1022/17",
+      "year": 2,
+      "department": "Biotechnology",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section C",
+      "dorm": 11,
+      "block": 5,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "caffxmc6arlrsjrjs17foyvr",
+          "group_name": "ሒሳብና ንብረት ክፍል አባላት መረጃ መመዝገቢያ",
+          "position": "leader",
+          "sub_groups": [
+            {
+              "sub_group_id": "ccvhlpuyxqb6ptgax60dtv5c",
+              "sub_group_name": "የሒሳብ ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$1c24f0e34df8b1cc3ece529d15fe99d0$45c215d74edd937b65fc8e49c5a9e141a3b1fead057e13340efde2bbf4331af0bc292d1cab99f5de9f0500108ddbfa862f84c952ec8c460140e4b2b9fc9ca0dc",
+      "initial_password": "117696"
+    },
+    {
+      "id": "caq2l0tsj0olzyktkzm2i3y0",
+      "first_name": "ናትናኤል",
+      "father_name": "በቀለ",
+      "grandfather_name": "አስፋው",
+      "phone_number": "0911000023",
+      "second_phone_number": null,
+      "student_id": "ETS1023/18",
+      "year": 3,
+      "department": "Applied Science",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section D",
+      "dorm": 12,
+      "block": 6,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "caffxmc6arlrsjrjs17foyvr",
+          "group_name": "ሒሳብና ንብረት ክፍል አባላት መረጃ መመዝገቢያ",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "cshx1emunbas9g8qte02x3ck",
+              "sub_group_name": "የንብረት ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$7904dc33b47973b4a4d26179ebcf8755$1a7045c4f9f1b44bf1ab2bf6b8d8e9415444284d9f3b6c0314d1a3f30401d2b8cfb2d2b46292ba88180ae6649ae12d9ecf72205d26c6f4a12c600085c7bc54ce",
+      "initial_password": "457094"
+    },
+    {
+      "id": "coxydfh7cjso7rlqwmfh817u",
+      "first_name": "ሄለን",
+      "father_name": "ሙሉጌታ",
+      "grandfather_name": "መኮንን",
+      "phone_number": "0911000024",
+      "second_phone_number": "0912000024",
+      "student_id": "ETS1024/16",
+      "year": 4,
+      "department": "Food Science",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section A",
+      "dorm": 1,
+      "block": 1,
+      "christian_name": "ሚካኤል",
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": true,
+        "granted_by": "c4e4j5ee7j4zpi48urq3d7s9",
+        "granted_at": "2026-12-13T05:42:12.740Z",
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "chx57r0w6cvm24xj6xigmrdq",
+          "group_name": "የሞያና በጎ አድራጎት ማስተባበሪያ ክፍል",
+          "position": "leader",
+          "sub_groups": [
+            {
+              "sub_group_id": "cf44vx2v29z46hzouzn5vun8",
+              "sub_group_name": "የሞያ አገልግሎት ንዑስ ክፍል",
+              "position": "leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$876741760260cd61245c4265619f9ef9$6964c1c404a24f4dbafae339e69a671bce46f342da77c71ffdf5926b73e31f5afa06309bc5e3f8061568c02a5f77384704a43215acd4b96ac5eea1a65cd03dd3",
+      "initial_password": "485183"
+    },
+    {
+      "id": "cwd52s0lvlela202m1h3r1sx",
+      "first_name": "ሚካኤል",
+      "father_name": "ገብረ",
+      "grandfather_name": "ወልደ",
+      "phone_number": "0911000025",
+      "second_phone_number": null,
+      "student_id": "ETS1025/17",
+      "year": 5,
+      "department": "Software Engineering",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section B",
+      "dorm": 2,
+      "block": 2,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "chx57r0w6cvm24xj6xigmrdq",
+          "group_name": "የሞያና በጎ አድራጎት ማስተባበሪያ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "c8yk1nms9xtn9rnw3vs4ttmf",
+              "sub_group_name": "የበጎ አድራጎት ንዑስ ክፍል",
+              "position": "vice_leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$0b4e5525d9b6c8018659c3adf54deede$72af32e675695a72a075cbe035a9fc09060995c7790b63497641908edc535646baa06c6086817dfd7080fbb78ecc4b92ec97fce173b8d04690768da93d5b2627",
+      "initial_password": "482999"
+    },
+    {
+      "id": "cw919hofbzw6shet9x6mepsb",
+      "first_name": "ማርያም",
+      "father_name": "ተስፋዬ",
+      "grandfather_name": "ኃይለማርያም",
+      "phone_number": "0911000026",
+      "second_phone_number": null,
+      "student_id": "ETS1026/18",
+      "year": 6,
+      "department": "Electrical and Computer Engineering",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section C",
+      "dorm": 3,
+      "block": 3,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "chx57r0w6cvm24xj6xigmrdq",
+          "group_name": "የሞያና በጎ አድራጎት ማስተባበሪያ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "clv3sohv6z9ofael7ibj6we6",
+              "sub_group_name": "የቤተ መጻሕፍትና መዛግብት ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$8dcaa95124f41c3f1da6d9faa0187877$9285b3042b7a52e4d1a26ec72181211feae2856df33c7951d807e7e93280360e1e3a2a7ee97603d3d8793b1ffc0f50d503ffa145511beca8fbc5ea17f2bdbb7e",
+      "initial_password": "140633"
+    },
+    {
+      "id": "cwebawthcxria9i9y1mmqtfr",
+      "first_name": "ዮሐንስ",
+      "father_name": "ኃይሉ",
+      "grandfather_name": "ግርማ",
+      "phone_number": "0911000027",
+      "second_phone_number": "0912000027",
+      "student_id": "ETS1027/16",
+      "year": 7,
+      "department": "Civil Engineering",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section D",
+      "dorm": 4,
+      "block": 4,
+      "christian_name": null,
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cp6gv55ytghvrzemvtegk0lh",
+          "group_name": "የቋንቋዎችና ልዩ ፍላጎቶች አገልግሎት ማስተባበሪያ ክፍል",
+          "position": "leader",
+          "sub_groups": [
+            {
+              "sub_group_id": "c0s1nj62tm7hx89kwx7j8vtm",
+              "sub_group_name": "የቋንቋዎች ማስተባበሪያ ንዑስ ክፍል",
+              "position": "leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$862d30b122239cc1b5b0f8c91f268589$a532bc1f589ac1fae8bd6f498256bf534c40650153f9a2fbd3cc5c7da3c529679fb7facf43179d8275817d5b8da8692935e3616ee219f6b3032f8cae18ccce57",
+      "initial_password": "379477"
+    },
+    {
+      "id": "c1kj9z6dosrx4hvi44dt30sl",
+      "first_name": "ሕይወት",
+      "father_name": "ደረጀ",
+      "grandfather_name": "ተክለ",
+      "phone_number": "0911000028",
+      "second_phone_number": null,
+      "student_id": "ETS1028/17",
+      "year": 1,
+      "department": "Mechanical Engineering",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section A",
+      "dorm": 5,
+      "block": 5,
+      "christian_name": "ሚካኤል",
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": true,
+        "granted_by": "c4e4j5ee7j4zpi48urq3d7s9",
+        "granted_at": "2026-12-13T05:42:12.740Z",
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cp6gv55ytghvrzemvtegk0lh",
+          "group_name": "የቋንቋዎችና ልዩ ፍላጎቶች አገልግሎት ማስተባበሪያ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "ctkmm463j2uutht8lsup6tzx",
+              "sub_group_name": "የልዩ ፍላጎት መርሓግብራት ማስተባበሪያ ንዑስ ክፍል",
+              "position": "secretary"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$f64736f97344f03158e55208dabfa748$dba4c9e144563ddfb0bf0a6bec25dbc8d9ddfa74cab6d62c8018309d517f299d1e587b083eaa9ef411c7f2f1a99fdb7166f55e3943a160368c4ae5df58745735",
+      "initial_password": "366963"
+    },
+    {
+      "id": "c5pwwnoo9a94gw70x28isvc0",
+      "first_name": "ዳዊት",
+      "father_name": "አለሙ",
+      "grandfather_name": "አስፋው",
+      "phone_number": "0911000029",
+      "second_phone_number": null,
+      "student_id": "ETS1029/18",
+      "year": 2,
+      "department": "Architecture",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section B",
+      "dorm": 6,
+      "block": 6,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cfiiqwwyraukhsnbwtjl7xew",
+          "group_name": "ዕቅድ ክትትል፣ ሪፖርትና መረጃ ማደራጃ ክፍል",
+          "position": "leader",
+          "sub_groups": [
+            {
+              "sub_group_id": "cykfj77by3zr72nzs8l1omk6",
+              "sub_group_name": "ዕቅድ ክትትልና ሪፖርት ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$dfa8579e17d747b370d4ad288b79909e$68f592be10393a17c6b02ff4e506b3668ed686fe96f2753e5670471cb15355fd3d978aa521468090bd27d51e4ef3ea83fa1d1c3162f4baf373e67f52676b5788",
+      "initial_password": "291053"
+    },
+    {
+      "id": "cyj1ldfvxccefnx5ik9zeuzn",
+      "first_name": "ሳራ",
+      "father_name": "ታደሰ",
+      "grandfather_name": "መኮንን",
+      "phone_number": "0911000030",
+      "second_phone_number": "0912000030",
+      "student_id": "ETS1030/16",
+      "year": 3,
+      "department": "Biotechnology",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section C",
+      "dorm": 7,
+      "block": 1,
+      "christian_name": null,
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cfiiqwwyraukhsnbwtjl7xew",
+          "group_name": "ዕቅድ ክትትል፣ ሪፖርትና መረጃ ማደራጃ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "cgk7kiishw4a3h6qzmbga9x1",
+              "sub_group_name": "መረጃ ማደራጃ ንዑስ ክፍል",
+              "position": "vice_leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$f63245e87d9f784dbaf859a4eb9a5736$d16d7cf7c517ff42e3025d5df48c57630ceb9260b678093455bd48d4ff6076d8cfb9668e308c40bd61caaf0d1089098d171712da9d9807baea79a60c4c48a80b",
+      "initial_password": "667051"
+    },
+    {
+      "id": "cxqel9rjs6nlreh0p66qb4g2",
+      "first_name": "አቤል",
+      "father_name": "በቀለ",
+      "grandfather_name": "ወልደ",
+      "phone_number": "0911000031",
+      "second_phone_number": null,
+      "student_id": "ETS1031/17",
+      "year": 4,
+      "department": "Applied Science",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section D",
+      "dorm": 8,
+      "block": 2,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cfiiqwwyraukhsnbwtjl7xew",
+          "group_name": "ዕቅድ ክትትል፣ ሪፖርትና መረጃ ማደራጃ ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "c21eaazili6yc2ll622s6qpz",
+              "sub_group_name": "ኢንፎርሜሽን ቴክኖሎጂ / አይቲ ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$2f6f9e84a7ffac619648d3732e5213e4$6aa58fee98ca464be0e384f61c08cc1717f6e91f3c804604c17a9f44db48494fadfd115e7886fb599f155536d3625171aa62141a443de416702b40557673e80a",
+      "initial_password": "049883"
+    },
+    {
+      "id": "ce37jhuvm6hh4aw6c6roug49",
+      "first_name": "ሩት",
+      "father_name": "ሙሉጌታ",
+      "grandfather_name": "ኃይለማርያም",
+      "phone_number": "0911000032",
+      "second_phone_number": null,
+      "student_id": "ETS1032/18",
+      "year": 5,
+      "department": "Food Science",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section A",
+      "dorm": 9,
+      "block": 3,
+      "christian_name": "ሚካኤል",
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": true,
+        "granted_by": "c4e4j5ee7j4zpi48urq3d7s9",
+        "granted_at": "2026-12-13T05:42:12.740Z",
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cpvikt0rq2yg0eg933f6b71f",
+          "group_name": "የኦዲት እና ኢንስፔክሽን አገልግሎት ክፍል",
+          "position": "leader",
+          "sub_groups": [
+            {
+              "sub_group_id": "csd9q9cp7qvvkeg8rnvbc8gn",
+              "sub_group_name": "የኦዲት ንዑስ ክፍል",
+              "position": "member"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$5dde2ab2ae31df74887a8f40ea58191f$e80230c20d19a3b41f2a08731eac0ce904ffbec11415cfcb26d9514d2938534ec217631064238296ad70dc17f1eb3bb2a8ea962511faccd6658a58cfebc951bc",
+      "initial_password": "386802"
+    },
+    {
+      "id": "c9ek38lphgfr9ipuibza3ryr",
+      "first_name": "ተስፋዬ",
+      "father_name": "ገብረ",
+      "grandfather_name": "ግርማ",
+      "phone_number": "0911000033",
+      "second_phone_number": "0912000033",
+      "student_id": "ETS1033/16",
+      "year": 6,
+      "department": "Software Engineering",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section B",
+      "dorm": 10,
+      "block": 4,
+      "christian_name": null,
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cpvikt0rq2yg0eg933f6b71f",
+          "group_name": "የኦዲት እና ኢንስፔክሽን አገልግሎት ክፍል",
+          "position": null,
+          "sub_groups": [
+            {
+              "sub_group_id": "c338ly3fh4saiccwu54j5d9b",
+              "sub_group_name": "የኢንስፔክሽን ንዑስ ክፍል",
+              "position": "leader"
+            }
+          ]
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$7aa515b2d32bf5b23be61563f2fba1ea$1850bda6d385e551d98f2891cd5c0700b0441b94508dd4ace79df235ebaf141a39c6286d15405e3331c056eeb0481ad097f2963f76d96e317b7de8eec7470e33",
+      "initial_password": "277457"
+    },
+    {
+      "id": "cgktt2qsow2ov2dg00clyukg",
+      "first_name": "ሰላማዊት",
+      "father_name": "ተስፋዬ",
+      "grandfather_name": "ተክለ",
+      "phone_number": "0911000034",
+      "second_phone_number": null,
+      "student_id": "ETS1034/17",
+      "year": 7,
+      "department": "Electrical and Computer Engineering",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section C",
+      "dorm": 11,
+      "block": 5,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "member",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "approved",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [
+        {
+          "group_id": "cia7c89h8zw9hudcuwn46bri",
+          "group_name": "የጊቢጉባኤ ጽሕፈት ቤት",
+          "position": null,
+          "sub_groups": []
+        }
+      ],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$0de362909104f9983cb26a956aabe945$8319fece46dd1794d7997aa7929bb9d0b43c32d99f40c0fc15e6b1f31fa56e8e4480be7128a17a8059bc1c3642b07d5962ba5345d1291d5f7a86609f5222bb3c",
+      "initial_password": "664557"
+    },
+    {
+      "id": "c2rq2kfhttw4lqm7bhkg33hd",
+      "first_name": "ናትናኤል",
+      "father_name": "ኃይሉ",
+      "grandfather_name": "አስፋው",
+      "phone_number": "0911000035",
+      "second_phone_number": null,
+      "student_id": "ETS1035/18",
+      "year": 1,
+      "department": "Civil Engineering",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section D",
+      "dorm": 12,
+      "block": 6,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "student",
+      "permissions": [],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": null,
+      "registration_status": "approved",
+      "membership_status": "not_applied",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$78c2a05b992818b57c4f70cfff3122e5$193292a18141f36ecf774e053c39b12fd1c5fdac841fd7c67e372b276bdceafcaca743c6955777cac4e5de34faa026d4748783269bbd11719c910e4da03ecae3",
+      "initial_password": "479104"
+    },
+    {
+      "id": "c4e4j5ee7j4zpi48urq3d7s9",
+      "first_name": "ሄለን",
+      "father_name": "ደረጀ",
+      "grandfather_name": "መኮንን",
+      "phone_number": "0911000036",
+      "second_phone_number": "0912000036",
+      "student_id": "ETS1036/16",
+      "year": 2,
+      "department": "Mechanical Engineering",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section A",
+      "dorm": 1,
+      "block": 1,
+      "christian_name": "ሚካኤል",
+      "confession_father": false,
+      "confession_father_name": null,
+      "confession_father_phone_number": null,
+      "previous_service": {
+        "list": [
+          "ቅድመ ጊቢ ጉባኤ"
+        ],
+        "other": null
+      },
+      "role": "student",
+      "permissions": [
+        "users:register",
+        "registration_permissions:grant",
+        "users:read_unapproved",
+        "users:update_unapproved",
+        "users:delete_unapproved"
+      ],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": "sub_admin",
+      "registration_status": "approved",
+      "membership_status": "not_applied",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$68994cbdd3a250b4fda0f57f31953ccb$d7b92fc1164accf7474b9dbf2411c754c3c3f6af4deb0137a718c935c101c1a18e0e8a58f562a10a1031588a8edf6e88031709c2fa34e27ae4a0e55a043749dc",
+      "initial_password": "097064"
+    },
+    {
+      "id": "cnxh2hmid4fvv4zedejoyrm8",
+      "first_name": "ሚካኤል",
+      "father_name": "አለሙ",
+      "grandfather_name": "ወልደ",
+      "phone_number": "0911000037",
+      "second_phone_number": null,
+      "student_id": "ETS1037/17",
+      "year": 3,
+      "department": "Architecture",
+      "gender": "M",
+      "language": {
+        "list": [
+          "አማርኛ"
+        ],
+        "other": null
+      },
+      "section": "Section B",
+      "dorm": 2,
+      "block": 2,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ክህነት"
+        ],
+        "other": null
+      },
+      "role": "student",
+      "permissions": [
+        "users:read",
+        "users:create",
+        "users:update",
+        "users:delete",
+        "membership:approve",
+        "groups:assign"
+      ],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": "admin",
+      "registration_status": "approved",
+      "membership_status": "not_applied",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$51d19cc7e4e32e9491bc40cd82cb17c7$4bef0c9df08d969e385146c6033bd362fe7a4b0607de296780a812c6edb1f1f545c5c27788d88912efbc439d7baf22be69f35dd9095d0c562cdbc5ec5e33c22e",
+      "initial_password": "903680"
+    },
+    {
+      "id": "cr56oxq78bv4ly23los3f9za",
+      "first_name": "ማርያም",
+      "father_name": "ታደሰ",
+      "grandfather_name": "ኃይለማርያም",
+      "phone_number": "0911000038",
+      "second_phone_number": null,
+      "student_id": "ETS1038/18",
+      "year": 4,
+      "department": "Biotechnology",
+      "gender": "F",
+      "language": {
+        "list": [
+          "አማርኛ",
+          "አፋን ኦሮሞ"
+        ],
+        "other": null
+      },
+      "section": "Section C",
+      "dorm": 3,
+      "block": 3,
+      "christian_name": null,
+      "confession_father": true,
+      "confession_father_name": "አባ ገብረ መድኅን",
+      "confession_father_phone_number": "0912345678",
+      "previous_service": {
+        "list": [
+          "ሰንበት ትምህርት ቤት"
+        ],
+        "other": null
+      },
+      "role": "student",
+      "permissions": [
+        "*"
+      ],
+      "registration_permission": {
+        "can_register": false,
+        "granted_by": null,
+        "granted_at": null,
+        "expires_at": null
+      },
+      "admin": "super_admin",
+      "registration_status": "approved",
+      "membership_status": "not_applied",
+      "is_account_activated": true,
+      "must_change_password": true,
+      "groups": [],
+      "created_at": "2026-12-13T05:42:12.740Z",
+      "updated_at": "2026-12-13T05:42:12.740Z",
+      "password_hash": "scrypt$e9e29af92eabe3a6f773f772dbf5fa78$577c4b7fb7fde55dc2d6b0f7e95729011b74d28bbb5e79bcd287a60dd002bc9eb8910da44c10a9284045f65dc38d1c41149bd23874ff6473884b3fdc35821b1a",
+      "initial_password": "964184"
+    }
+  ]
+}

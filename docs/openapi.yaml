@@ -1,0 +1,113 @@
+openapi: 3.0.3
+info:
+  title: Orthodox Directory API
+  version: 1.0.0
+  description: File-backed integration API for the agreed group, sub-group, and user data contract.
+servers:
+  - url: http://localhost:4000/api/v1
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: Service is healthy
+  /groups:
+    get:
+      summary: Get the complete group and sub-group catalog
+      responses:
+        '200':
+          description: Group catalog
+  /bootstrap:
+    get:
+      summary: Get the complete import payload
+      security:
+        - ClientApiKey: []
+      parameters:
+        - in: query
+          name: include_credentials
+          schema: { type: boolean, default: false }
+          description: Testing only. When true, also requires X-Bootstrap-Api-Key.
+      responses:
+        '200':
+          description: Versioned groups and user data
+        '401': { description: Missing or invalid client API key }
+        '403': { description: Missing or invalid bootstrap key for credential export }
+  /users:
+    get:
+      summary: List users with optional filters
+      security:
+        - ClientApiKey: []
+      parameters:
+        - in: query
+          name: role
+          schema: { type: string, enum: [student, member] }
+        - in: query
+          name: admin
+          schema: { type: string, enum: [sub_admin, admin, super_admin] }
+        - in: query
+          name: student_id
+          schema: { type: string }
+        - in: query
+          name: group_id
+          schema: { type: string }
+      responses:
+        '200': { description: Filtered user list }
+        '401': { description: Missing or invalid API key }
+  /users/{userId}:
+    get:
+      summary: Get one user
+      security:
+        - ClientApiKey: []
+      parameters:
+        - in: path
+          name: userId
+          required: true
+          schema: { type: string }
+      responses:
+        '200': { description: User record }
+        '404': { description: User not found }
+  /auth/sign-in:
+    post:
+      summary: Sign in with student ID and initial password
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [student_id, password]
+              properties:
+                student_id: { type: string, example: ETS1001/17 }
+                password: { type: string, minLength: 6, maxLength: 6, example: '004219' }
+      responses:
+        '200': { description: JWT and public user profile }
+        '401': { description: Invalid credentials }
+  /auth/change-password:
+    post:
+      summary: Change the initial password
+      security:
+        - BearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [current_password, new_password]
+              properties:
+                current_password: { type: string }
+                new_password: { type: string, minLength: 8 }
+      responses:
+        '200': { description: Password changed }
+        '401': { description: Missing or invalid JWT }
+components:
+  securitySchemes:
+    ClientApiKey:
+      type: apiKey
+      in: header
+      name: x-api-key
+    BearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
