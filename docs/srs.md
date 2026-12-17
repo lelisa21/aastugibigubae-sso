@@ -60,13 +60,13 @@ Assignment IDs identify service records and must be retained during import. `sta
 
 ## 5. Password and sign-in behavior
 
-The mock dataset has a literal string field named `password`. This project does not hash or rewrite it. The complete bootstrap payload includes the exact password field so every consuming system gets the same source shape; the endpoint requires `x-api-key`. Sign-in compares the submitted password string with the mock record and returns a JWT plus the profile without its password. Other user profile endpoints also omit the password.
+The mock dataset has a literal string field named `password`. This project does not hash or rewrite it. The complete bootstrap payload includes the exact password field so every consuming system gets the same source shape. Sign-in compares the submitted password string with the mock record and returns a JWT plus the profile without its password. Other user profile endpoints also omit the password. Request API-key verification is disabled for now.
 
 The JSON fixture is read-only at runtime. This API has no password-change endpoint and does not write updates back to the canonical file. Consuming systems own their local database and authentication behavior after the one-time import. The fixture is mock integration data, not a production credential store.
 
 ## 6. One-time import requirements
 
-1. The consumer requests `GET /api/v1/bootstrap` once from its backend using `x-api-key`.
+1. The consumer requests `GET /api/v1/bootstrap` once from its backend.
 2. It validates `success`, `schema_version`, all required fields, IDs, and assignment dates before writing data.
 3. It imports groups, subgroups, users, passwords, and service assignments into its own database in one transaction, preserving IDs, arrays, nulls, and field types.
 4. It stores `schema_version` and `generated_at` with its local import record, then marks initial provisioning complete.
@@ -78,12 +78,13 @@ Contract changes must be intentional, documented, assigned a new schema version,
 
 | Method | Endpoint | Access | Purpose |
 |---|---|---|---|
+| GET | `/` | Public | Hosting platform health check |
 | GET | `/api/v1/health` | Public | Health check |
 | GET | `/api/v1/groups` | Public | Read group and subgroup catalog |
 | GET | `/api/v1/groups/:groupId` | Public | Read one catalog group |
-| GET | `/api/v1/bootstrap` | `x-api-key` | One-time canonical dataset export |
-| GET | `/api/v1/users` | `x-api-key` | Read user profiles; optional filters are `role`, `admin`, `student_id`, and `group_id` |
-| GET | `/api/v1/users/:userId` | `x-api-key` | Read one profile |
+| GET | `/api/v1/bootstrap` | Public for now | One-time canonical dataset export |
+| GET | `/api/v1/users` | Public for now | Read user profiles; optional filters are `role`, `admin`, `student_id`, and `group_id` |
+| GET | `/api/v1/users/:userId` | Public for now | Read one profile |
 | POST | `/api/v1/auth/sign-in` | Public | Verify a mock student ID/password and issue a JWT |
 
 The bootstrap response includes the dataset's literal `password` values. Normal user profile responses omit `password`.

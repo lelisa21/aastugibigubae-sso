@@ -1,10 +1,10 @@
 # One-time consumer data handoff
 
-The bootstrap endpoint is a one-time handoff of the canonical mock dataset to each consuming system. The consuming system should fetch it on its **backend**, import it into its own database, and serve its application from that local database afterward. Keep the API key on the server. This is initial provisioning, not ongoing synchronization or a live dependency on this API.
+The bootstrap endpoint is a one-time handoff of the canonical mock dataset to each consuming system. The consuming system should fetch it on its **backend**, import it into its own database, and serve its application from that local database afterward. This is initial provisioning, not ongoing synchronization or a live dependency on this API.
 
 Recommended sequence:
 
-1. Request `GET /api/v1/bootstrap` once with `x-api-key` from the consuming backend.
+1. Request `GET /api/v1/bootstrap` once from the consuming backend.
 2. Check `success === true` and require a `data.schema_version` supported by that consumer. Store the schema version and `generated_at` with the consumer's import record.
 3. Validate the complete payload against the canonical contract before writing any data. Reject unknown versions or invalid required fields rather than silently reshaping them.
 4. In one database transaction, import groups by `group_id`, sub-groups by `sub_group_id`, and users by `id` (or the agreed unique `student_id`).

@@ -1,25 +1,14 @@
-import { Router, type Request, type Response } from 'express';
+import { Router } from 'express';
 import jwt from 'jsonwebtoken';
 import { readStore, publicUser } from '../store';
 
 const router = Router();
 
-function requireClientKey(req: Request, res: Response): boolean {
-  const expected = process.env.BOOTSTRAP_API_KEY;
-  if (!expected || req.header('x-api-key') !== expected) {
-    res.status(401).json({ success: false, message: 'A valid x-api-key header is required.' });
-    return false;
-  }
-  return true;
-}
-
 router.get('/health', (_req, res) =>
   res.json({ success: true, service: 'gibigubae-sso-api', status: 'ok' })
 );
 
-router.get('/bootstrap', async (req, res, next) => {
-  if (!requireClientKey(req, res)) return;
-
+router.get('/bootstrap', async (_req, res, next) => {
   try {
     const store = await readStore();
     res.json({
@@ -62,8 +51,6 @@ router.get('/groups/:groupId', async (req, res, next) => {
 });
 
 router.get('/users', async (req, res, next) => {
-  if (!requireClientKey(req, res)) return;
-
   try {
     const store = await readStore();
     const { role, admin, student_id: studentId, group_id: groupId } = req.query;
@@ -76,20 +63,18 @@ router.get('/users', async (req, res, next) => {
     if (typeof groupId === 'string') {
       users = users.filter((user) => user.groups.some((group) => group.group_id === groupId));
     }
-    res.json({ success: true, data: users.map(publicUser), meta: { count: users.length } });
+    res.json({ success: true, data: users, meta: { count: users.length } });
   } catch (error) {
     next(error);
   }
 });
 
 router.get('/users/:userId', async (req, res, next) => {
-  if (!requireClientKey(req, res)) return;
-
   try {
     const store = await readStore();
     const user = store.users.find((item) => item.id === req.params.userId);
     if (!user) return res.status(404).json({ success: false, message: 'User not found.' });
-    res.json({ success: true, data: publicUser(user) });
+    res.json({ success: true, data: user });
   } catch (error) {
     next(error);
   }

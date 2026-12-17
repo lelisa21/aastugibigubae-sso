@@ -21,17 +21,12 @@ paths:
   /bootstrap:
     get:
       summary: Get the complete canonical payload for initial import
-      security:
-        - ClientApiKey: []
       responses:
         '200':
           description: Complete one-time payload with the same fields as the canonical JSON, including literal mock passwords. User group and sub-group assignments include stable assignment IDs and service start/end dates.
-        '401': { description: Missing or invalid client API key }
   /users:
     get:
       summary: List users with optional filters
-      security:
-        - ClientApiKey: []
       parameters:
         - in: query
           name: role
@@ -47,12 +42,9 @@ paths:
           schema: { type: string }
       responses:
         '200': { description: Filtered user list }
-        '401': { description: Missing or invalid API key }
   /users/{userId}:
     get:
       summary: Get one user
-      security:
-        - ClientApiKey: []
       parameters:
         - in: path
           name: userId
@@ -77,9 +69,3 @@ paths:
       responses:
         '200': { description: JWT and user profile without password }
         '401': { description: Invalid credentials }
-components:
-  securitySchemes:
-    ClientApiKey:
-      type: apiKey
-      in: header
-      name: x-api-key
