@@ -1,4 +1,7 @@
-export type Position = 'member' | 'leader' | 'vice_leader' | 'secretary' | null;
+export type Role = 'student' | 'member';
+export type GroupPosition = 'leader' | 'vice_leader' | 'secretary' | null;
+export type SubGroupPosition = 'member' | 'leader' | 'vice_leader' | 'secretary';
+export type AdminRole = 'sub_admin' | 'admin' | 'super_admin' | null;
 
 export interface SubGroup {
   sub_group_id: string;
@@ -11,15 +14,21 @@ export interface Group {
   sub_groups: SubGroup[];
 }
 
+export interface UserSubGroup extends SubGroup {
+  position: SubGroupPosition;
+  sub_group_membership_id: string;
+  start_date: string;
+  end_date: string | null;
+}
+
 export interface UserGroup {
+  group_membership_id: string;
   group_id: string;
   group_name: string;
-  position: Exclude<Position, 'member'>;
-  sub_groups: Array<{
-    sub_group_id: string;
-    sub_group_name: string;
-    position: Position;
-  }>;
+  position: GroupPosition;
+  start_date: string;
+  end_date: string | null;
+  sub_groups: UserSubGroup[];
 }
 
 export interface MockUser {
@@ -42,20 +51,23 @@ export interface MockUser {
   confession_father_name: string | null;
   confession_father_phone_number: string | null;
   previous_service: { list: string[]; other: string | null };
-  role: 'student' | 'member';
+  role: Role;
   permissions: string[];
-  registration_permission: { can_register: boolean; granted_by: string | null; granted_at: string | null; expires_at: string | null };
-  admin: 'sub_admin' | 'admin' | 'super_admin' | null;
-  registration_status: 'approved' | 'pending' | 'rejected';
-  membership_status: 'approved' | 'not_applied' | 'pending' | 'rejected';
-  is_account_activated: boolean;
-  must_change_password: boolean;
+  registration_permission: {
+    can_register: boolean;
+    granted_by: string | null;
+    granted_at: string | null;
+    expires_at: string | null;
+  };
+  admin: AdminRole;
+  registration_status: string;
   groups: UserGroup[];
   created_at: string;
   updated_at: string;
-  password_hash: string;
-  initial_password: string | null;
+  password: string;
 }
+
+export type PublicUser = Omit<MockUser, 'password'>;
 
 export interface Store {
   schema_version: string;

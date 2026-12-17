@@ -1,8 +1,8 @@
 openapi: 3.0.3
 info:
-  title: Orthodox Directory API
+  title: Gibigubae SSO API
   version: 1.0.0
-  description: File-backed integration API for the agreed group, sub-group, and user data contract.
+  description: File-backed source for a one-time, canonical, versioned group, sub-group, and user data handoff. Consuming systems import locally and use their own database afterward.
 servers:
   - url: http://localhost:4000/api/v1
 paths:
@@ -20,19 +20,13 @@ paths:
           description: Group catalog
   /bootstrap:
     get:
-      summary: Get the complete import payload
+      summary: Get the complete canonical payload for initial import
       security:
         - ClientApiKey: []
-      parameters:
-        - in: query
-          name: include_credentials
-          schema: { type: boolean, default: false }
-          description: Testing only. When true, also requires X-Bootstrap-Api-Key.
       responses:
         '200':
-          description: Versioned groups and user data
+          description: Complete one-time payload with the same fields as the canonical JSON, including literal mock passwords. User group and sub-group assignments include stable assignment IDs and service start/end dates.
         '401': { description: Missing or invalid client API key }
-        '403': { description: Missing or invalid bootstrap key for credential export }
   /users:
     get:
       summary: List users with optional filters
@@ -69,7 +63,7 @@ paths:
         '404': { description: User not found }
   /auth/sign-in:
     post:
-      summary: Sign in with student ID and initial password
+      summary: Sign in with student ID and the password in the mock dataset
       requestBody:
         required: true
         content:
@@ -79,35 +73,13 @@ paths:
               required: [student_id, password]
               properties:
                 student_id: { type: string, example: ETS1001/17 }
-                password: { type: string, minLength: 6, maxLength: 6, example: '004219' }
+                password: { type: string, example: '290423' }
       responses:
-        '200': { description: JWT and public user profile }
+        '200': { description: JWT and user profile without password }
         '401': { description: Invalid credentials }
-  /auth/change-password:
-    post:
-      summary: Change the initial password
-      security:
-        - BearerAuth: []
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              type: object
-              required: [current_password, new_password]
-              properties:
-                current_password: { type: string }
-                new_password: { type: string, minLength: 8 }
-      responses:
-        '200': { description: Password changed }
-        '401': { description: Missing or invalid JWT }
 components:
   securitySchemes:
     ClientApiKey:
       type: apiKey
       in: header
       name: x-api-key
-    BearerAuth:
-      type: http
-      scheme: bearer
-      bearerFormat: JWT

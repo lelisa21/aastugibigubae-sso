@@ -21,4 +21,4 @@ app.use((error: unknown, _req: express.Request, res: express.Response, _next: ex
   res.status(500).json({ success: false, message: 'Internal server error.' });
 });
 
-app.listen(port, () => console.log(`Orthodox Directory API listening on port ${port} (${apiBasePath})`));
+app.listen(port, () => console.log(`Gibigubae SSO API listening on port ${port} (${apiBasePath})`));

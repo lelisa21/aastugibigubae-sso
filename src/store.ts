@@ -1,4 +1,4 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { MockUser, Store } from './types';
 
@@ -9,11 +9,9 @@ export async function readStore(): Promise<Store> {
   return JSON.parse(raw) as Store;
 }
 
-export async function writeStore(store: Store): Promise<void> {
-  await writeFile(DATA_FILE, JSON.stringify(store, null, 2) + '\n', 'utf8');
+export function publicUser(user: MockUser) {
+  const { password: _password, ...publicProfile } = user;
+  return publicProfile;
 }
 
-export function publicUser(user: MockUser, includeInitialPassword = false) {
-  const { password_hash: _passwordHash, initial_password: initialPassword, ...safe } = user;
-  return includeInitialPassword ? { ...safe, initial_password: initialPassword } : safe;
-}
+
